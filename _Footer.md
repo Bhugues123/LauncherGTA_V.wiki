@@ -1,0 +1,1 @@
+![Exemple 1](https://escape-life.fr/images/launcher1.png)
